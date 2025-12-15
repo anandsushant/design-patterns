@@ -1,4 +1,6 @@
 // fast_prng.h
+// this file generates a random number and is used in the main producer_consumer.cpp
+// this code is taken from ChatGPT.
 #ifndef RANDOM_HPP
 #define RANDOM_HPP
 
